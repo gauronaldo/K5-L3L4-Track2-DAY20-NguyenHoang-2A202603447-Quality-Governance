@@ -1,6 +1,19 @@
 # Phần mở rộng
 
-Các điểm vào dưới đây là TODO chưa cài. Cách kiểm và tính điểm ở [STRETCH](../docs/STRETCH.md).
+Cách kiểm và tính điểm ở [STRETCH](../docs/STRETCH.md).
+
+## Trạng thái bài làm
+
+Đã cài S5–S14 (chạy offline trên fixture). S1–S4 chưa làm vì cần công cụ ngoài (GX, datacontract-cli, OPA, Marquez/Docker).
+
+| Mã | Kết quả phép kiểm công khai | Bằng chứng sinh ra |
+|---|---|---|
+| S5 | `tests/stretch/test_s5_draft.py`: 1/1 đạt (mock, 0 USD) | `results/stretch/draft.odcs.yaml`, `results/stretch/draft_review.json`, `results/llm_usage.jsonl` |
+| S6–S8 | `tests/stretch/test_s6_s8.py`: 7/7 đạt | `results/stretch/erasure_plan.json` |
+| S9–S10 | `tests/stretch/test_s9_s10.py`: 4/4 đạt | Dùng cho R3 trong `submission/REPORT.md` |
+| S11–S14 | `tests/stretch/test_s11_s14.py`: 12/12 đạt (S12 round-trip MLflow và S13 parser cần `uv sync --locked --extra obs`) | Kiểm trên fixture |
+
+## Điểm vào
 
 | Mã | Lệnh hoặc điểm vào | Bằng chứng |
 |---|---|---|
